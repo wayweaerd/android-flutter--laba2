@@ -76,11 +76,11 @@ MaterialApp
 - Оформлен текст через `TextStyle` (размер 32, белый цвет)
 
 ## Скриншот приложения
-![img](img/step8_shcherbakov.png)
+![img](img/step7.png)
 
 ## Как запустить проект
 ### Клонировать репозиторий
-`git clone <URL_репозитория>`
+`git clone <github.com/wayweaerd/android-flutter--laba2>`
 
 ### Перейти в папку проекта
 `cd first_flutter_app`
